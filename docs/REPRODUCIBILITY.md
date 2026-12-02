@@ -183,7 +183,7 @@ are not on PyPI. `pyproject.toml`'s `[tool.uv.sources]` declares them as **git
 sources (`@main`)**, so a fresh clone installs with no local sibling checkouts:
 
 ```bash
-uv venv && uv pip install -e .            # clone → install (pulls siblings from git)
+uv venv && uv pip install -e ".[dashboard]"   # clone → install (pulls siblings from git; [dashboard] adds vivarium-workbench)
 .venv/bin/python -m pytest -m "not network"
 ```
 
