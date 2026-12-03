@@ -16,7 +16,20 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+# The dashboard: viva-biomodels' `dashboard` extra carries vivarium-workbench
+# (with its chat) and the dashboard's own libraries. Nothing a process imports.
+dashboard = ["viva-biomodels[dashboard]"]
 dev = ["pytest>=7.4"]
+
+# `uv sync` installs no extras but does install uv's default dependency groups;
+# this group carries the dashboard extra into every `uv sync`, so
+# `vivarium-workbench serve` is always there. The compose image
+# (docker/compose.Dockerfile) syncs with --no-default-groups.
+[dependency-groups]
+workbench = ["viva-human-atlas[dashboard]"]
+
+[tool.uv]
+default-groups = ["workbench"]
 
 # These sibling process-packages are not on PyPI. Default to GIT sources so a
 # fresh clone installs with `uv pip install -e .` and no local sibling checkouts
