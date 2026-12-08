@@ -107,6 +107,8 @@ def get_viewers(ws_root) -> list:
         {
             "id": "hra-atlas-browser",
             "title": "HRA Computational Model Atlas",
+            "icon": "body",  # anatomy atlas — human-figure rail glyph
+
             "description": "3D HRA organ browser: pick an organ, see regions colored by model count, click through to BioModels.",
             # Matches any run whose study produced an atlas pack (viz/atlas/
             # atlas.json) — the run's output IS this viewer's input — so the run
@@ -120,6 +122,8 @@ def get_viewers(ws_root) -> list:
         {
             "id": "model-connectivity-network",
             "title": "Model Connectivity Network",
+            "icon": "network",  # linked-nodes rail glyph
+
             "description": "Force-directed graph of the curated corpus: models linked by shared molecular species (CHEBI/UniProt/KEGG/GO/Reactome) and shared HRA anatomy. Toggle layers, filter, click a model to see what it shares.",
             "kind": "launcher",
             "requires": ["network_pack"],
