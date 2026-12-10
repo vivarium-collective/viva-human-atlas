@@ -2,6 +2,12 @@ schema_version: 2
 name: human-atlas
 created: '2026-07-26'
 package_path: viva_human_atlas
+# Enable the viewers-bridge plugin so this workspace's two workbench viewers
+# (viva_human_atlas.workbench_viewers: the HRA atlas browser + the model-connectivity
+# network) render as rail rows. It is opt-in since vivarium-workbench #1900 made the
+# in-tree built-ins require explicit enablement; without this they silently disappear.
+plugins:
+  - viewers-bridge
 observables: []
 visualizations: []
 simulations: []
