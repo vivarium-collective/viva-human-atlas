@@ -1,1 +1,1 @@
-[]
+[{"name": "viewers-bridge", "css": ["/plugins/viewers-bridge/bridge.css"], "js": ["/plugins/viewers-bridge/bridge.js"], "panels": [], "viewer_rows": true, "capabilities": ["runs.db:read"], "view_only": false}]
