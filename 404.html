@@ -1,17 +1,14 @@
 <!doctype html>
-<meta charset="utf-8">
-<title>Redirecting… — viva-human-atlas</title>
-<meta name="robots" content="noindex">
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<title>Vivarium Workbench — viva-human-atlas</title>
 <script>
 (function () {
-  var OLD = "/viva-human-atlas/dashboard/";
-  var NEW = "/viva-human-atlas/workbench/";
-  var path = location.pathname;
-  if (path.indexOf(OLD) === 0) {
-    location.replace(NEW + path.slice(OLD.length) + location.search + location.hash);
-  } else {
-    location.replace(NEW);
-  }
+  try {
+    var p = (location.pathname || "/").replace(/^\/+|\/+$/g, "");
+    var h = "https://vivaworkbench.org/viva-human-atlas" + (p ? "/" + p : "") + (location.search || "") + (location.hash || "");
+    location.replace(h);
+  } catch (e) { location.replace("https://vivaworkbench.org/?ws=viva-human-atlas"); }
 })();
-</script>
-<p>Redirecting to the <a href="/viva-human-atlas/workbench/">viva-human-atlas read-only workbench</a>…</p>
+</script></head><body style="font:16px/1.5 -apple-system,sans-serif;margin:3rem;color:#5b6472">
+Opening in the Vivarium Workbench… <a href="https://vivaworkbench.org/viva-human-atlas">continue</a>.
+</body></html>
