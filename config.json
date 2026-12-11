@@ -1,6 +1,6 @@
 {
   "mode": "snapshot",
   "repo": "https://github.com/vivarium-collective/viva-human-atlas",
-  "commit": "b40caecdf777fdf16a7fd5855977a15050557336",
-  "generated_from_ref": "main"
+  "commit": "b095e9eddd68b36f52c2d1940daf47211fcbea34",
+  "generated_from_ref": "pilot/reusable-publish-v1"
 }
