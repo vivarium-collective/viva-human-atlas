@@ -22,6 +22,10 @@
 <header class="study-header">
   
   <div class="study-head-bar">
+    
+    <button type="button" id="study-back-embed" class="btn-mini" title="Back to all studies"
+            aria-label="Back to all studies"
+            style="display:none; margin-right:auto; align-items:center; gap:4px">&larr; Back</button>
     <span id="study-axis-markers" data-slug="corpus-coverage" style="display:inline-flex; gap:8px; align-items:center; flex-wrap:wrap"></span>
     
     <span class="study-dl study-export-wrap" style="position:relative; display:inline-flex; align-self:center">
@@ -1234,6 +1238,8 @@ search term misses entirely.
         <span class="classification-pill classification-unclassified">unclassified</span>
         <strong style="font-size: 0.9em;">full-corpus-widens-coverage</strong>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="full-corpus-widens-coverage" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Crossing the full committed 1,096-model catalog with the crosswalk covers materially more than the query-scoped study -- observed 635/1,730 AS nodes (36.7%) across 31/114 organ GLBs, roughly an order of magnitude above the 58/4 of model-coverage-3d.</div>
       
@@ -1276,6 +1282,8 @@ search term misses entirely.
         <span class="classification-pill classification-unclassified">unclassified</span>
         <strong style="font-size: 0.9em;">newly-reaches-kidney</strong>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="newly-reaches-kidney" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">Full-corpus coverage reaches kidney (VH_F/M_Kidney_L/_R), which the 25-result glucose query missed entirely -- confirming retrieval breadth, not query choice, is the coverage lever.</div>
       
@@ -1318,6 +1326,8 @@ search term misses entirely.
         <span class="classification-pill classification-unclassified">unclassified</span>
         <strong style="font-size: 0.9em;">catalog-retrieval-yield</strong>
         
+        
+        <button type="button" class="action-btn study-behavior-test-del" data-name="catalog-retrieval-yield" title="Delete this behavior test" style="margin-left:auto;font-size:0.72em;line-height:1;padding:2px 6px">✕</button>
       </div>
       <div style="margin-top: 6px; font-size: 0.95em;">The committed catalog retrieves all 1,096 curated BioModels IDs and organ-tags 82 of them (7.5%); only tagged models contribute coverage.</div>
       
@@ -1341,6 +1351,28 @@ search term misses entirely.
     
   </ul>
   
+
+  
+  <div id="study-behavior-test-authoring" style="margin-top:14px">
+    <h3 class="overview-label" style="font-size:0.95em">Declare a behavior test</h3>
+    <form class="study-behavior-test-add-form" onsubmit="return _submitStudyBehaviorTestAdd(this)" style="display:flex;flex-direction:column;gap:8px;max-width:680px">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end">
+        <label style="font-size:0.78em;color:#475569;flex:1;min-width:220px">Test name<br>
+          <input name="name" required placeholder="e.g. daughters-hydrated"
+                 style="width:100%;font-size:0.82em;padding:3px 6px"></label>
+        <label style="font-size:0.78em;color:#475569">Classification<br>
+          <select name="classification" style="font-size:0.82em;padding:3px 6px">
+            <option value="primary">primary</option>
+            <option value="secondary">secondary</option>
+          </select></label>
+      </div>
+      <textarea name="description" rows="2"
+                placeholder="What behavior do you expect? (the test's intent — the measure is added later via /tests)"
+                style="font-size:0.9em;padding:6px 8px;resize:vertical"></textarea>
+      <div><button type="submit" class="action-btn" style="font-size:0.82em">+ Declare a behavior test</button></div>
+    </form>
+    <div class="study-behavior-test-add-status muted" style="font-size:0.8em;margin-top:4px"></div>
+  </div>
   </div>
   </div>
 
@@ -1698,7 +1730,7 @@ search term misses entirely.
 </section>
 
 </main>
-<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-human-atlas", inputsDownloadBase: "https://github.com/vivarium-collective/viva-human-atlas/raw/main", provenance: {"repo_slug": "vivarium-collective/viva-human-atlas", "repo_url": "https://github.com/vivarium-collective/viva-human-atlas", "commit": "b40caecdf777fdf16a7fd5855977a15050557336", "commit_url": "https://github.com/vivarium-collective/viva-human-atlas/commit/b40caecdf777fdf16a7fd5855977a15050557336", "branch": "main", "lockfile": "uv.lock@0a4ec53580fb", "generated_at": "2026-12-11 15:06 UTC"} };</script>
+<script>window.__DASH_CONFIG__ = { mode: "snapshot", interactiveUrl: "https://github.com/vivarium-collective/viva-human-atlas", inputsDownloadBase: "https://github.com/vivarium-collective/viva-human-atlas/raw/main", provenance: {"repo_slug": "vivarium-collective/viva-human-atlas", "repo_url": "https://github.com/vivarium-collective/viva-human-atlas", "commit": "dada42d0fdc5dbfc77c12429589dd0dba80626e0", "commit_url": "https://github.com/vivarium-collective/viva-human-atlas/commit/dada42d0fdc5dbfc77c12429589dd0dba80626e0", "branch": "main", "lockfile": "uv.lock@d710ea0cef6c", "generated_at": "2026-12-13 03:44 UTC"} };</script>
 <script src="/assets/data-source.js"></script>
 <script src="/assets/backend-features.js"></script>
 <script src="/assets/rerun-link.js"></script>
